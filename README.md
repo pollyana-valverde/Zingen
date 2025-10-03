@@ -11,7 +11,7 @@
 
 ## 📸 Preview
 
-![preview do projeto](./assets/preview.png)  
+![preview do projeto](./assets/imagens/preview.png)  
 
 ---
 
