@@ -58,5 +58,5 @@ cd Zingen
 
 ## 👩‍💻 Autora
 
-Feito com 💜 por Pollyana Valverde.
+Feito por Pollyana Valverde.
 Projeto proposto pela Rocketseat.
